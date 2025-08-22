@@ -1,0 +1,8 @@
+OPENAI_API_KEY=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
+TAVILY_API_KEY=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
+LANGCHAIN_API_KEY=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
+# Add your MongoDB Atlas connection URI below. Example:
+# MONGO_URI=mongodb+srv://username:password@cluster0.mongodb.net/?retryWrites=true&w=majority
+MONGO_URI=mongodb+srv://johnson:johnson%40123@johnnyserver1.n3v0fv4.mongodb.net/?retryWrites=true&w=majority&appName=johnnyserver1
+MONGO_DB_NAME=research_briefs
+MONGO_COLLECTION=briefs
